@@ -2,6 +2,13 @@
 
 Pipeline phân tích dữ liệu đầu-cuối (end-to-end) được xây dựng từ 14 bảng dữ liệu thô (`data/raw/`), chuẩn hóa và đối chiếu vào SQLite (`data/output/logistics.db`), mô hình hóa qua các SQL view (`sql/views.sql`) và xuất ra các file CSV sẵn sàng cho công cụ BI (`exports/`).
 
+## Nguồn dữ liệu
+Bộ dữ liệu [Logistics Operations Database (2022–2024)](https://www.kaggle.com/datasets/yogape/logistics-operations-database) của tác giả yogape trên Kaggle, giấy phép MIT.
+
+Đây là **dữ liệu mô phỏng** về một công ty vận tải hư cấu, nên các phát hiện bên dưới không phải số liệu của doanh nghiệp thật.
+
+Để chạy lại, tải bộ dữ liệu và giải nén các file vào thư mục `data/raw/`.
+
 ## Chất lượng Dữ liệu & Đối chiếu
 - **Kiểm tra Khóa ngoại (Foreign Key Audit):** 0 bản ghi mồ côi (orphan records) trên toàn bộ 13 mối quan hệ cha-con được kiểm tra.
 - **Làm sạch bảng Cơ sở/Kho bãi (Facilities):** Chuẩn hóa các tọa độ nằm ngoài phạm vi hợp lệ (`latitude_clean`, `longitude_clean`) và gắn cờ các dòng bị lỗi định dạng giờ hoạt động (`operating_hours_flag`).
