@@ -1,3 +1,4 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:17491bd461f37e7621f3d659ebbe501a5560c3998ab26ae9d3ca2d99a552ab56
-size 260
+booking_type,load_count,total_revenue,total_fuel_cost,gross_after_fuel,fuel_margin_pct
+Contract,21545,75064564.99,24018658.87,51045906.12,68.0
+Dedicated,42337,148115645.72,47518590.66,100597055.06,67.92
+Spot,21528,75441218.23,24055742.51,51385475.72,68.11
