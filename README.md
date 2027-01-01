@@ -1,4 +1,4 @@
-# Portfolio Phân tích Dữ liệu Logistics (SQLite + Python + BI)
+# Phân tích Dữ liệu Logistics (SQLite + Python + BI)
 
 Pipeline phân tích dữ liệu đầu-cuối (end-to-end) được xây dựng từ 14 bảng dữ liệu thô (`data/raw/`), chuẩn hóa và đối chiếu vào SQLite (`data/output/logistics.db`), mô hình hóa qua các SQL view (`sql/views.sql`) và xuất ra các file CSV sẵn sàng cho công cụ BI (`exports/`).
 
